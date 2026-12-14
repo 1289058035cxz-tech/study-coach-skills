@@ -1,4 +1,4 @@
 interface:
   display_name: "笔记复习教练"
-  short_description: "每轮默认4—5题，优先课程题型要求，通俗讲解配规范答案，知识笔记与教练记录分开"
-  default_prompt: "使用 $obsidian-review-coach，结合本课程 Obsidian 知识笔记和历史画像，先核实题型要求；每轮默认4—5题，含必要诊断与复测，无明确要求时丰富题型。提交后先通俗讲解，再给完整规范参考答案；整理时将知识笔记与独立教练索引分开。"
+  short_description: "按到期任务安排闭卷回忆、术语专项与混合测验，按错因补弱并验证保持"
+  default_prompt: "使用 $obsidian-review-coach，结合我的笔记与到期任务安排复习，先不要透露答案或考点，提交后给规范答案，按错因和独立表现计划下次验证。"

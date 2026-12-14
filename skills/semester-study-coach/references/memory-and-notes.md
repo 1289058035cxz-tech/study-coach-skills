@@ -55,7 +55,7 @@ python3 "SKILL_ROOT/scripts/study_state.py" create-subject --name "某学科"
 - `status`：未知 / 初步理解 / 提示下可用 / 可独立使用 / 稳定迁移；
 - `confidence`：低/中/高，是证据可信度而非答对概率；
 - `evidence`：日期、session ID、item ID、scenario ID、完成方式（独立/提示后/参考后/自述/未知）、表现摘要、支持/反驳哪项判断；
-- `misconceptions`、`next_check`、`last_checked_on`、`review_due`（可以未知）。
+- `misconceptions`、`next_check`、`last_checked_on`、`review_due`（旧记录可以未知；新证据按[复习排期](adaptive.md)写入，保留可选 `review_schedule`、`review_paused` 和 `prerequisite_ids`）。
 
 判断规则：
 - 用户问得多可能是深入探究，不直接推断基础差；未答或跳过不等于答错。

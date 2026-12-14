@@ -1,4 +1,4 @@
 interface:
   display_name: "学期学习教练"
-  short_description: "按课程性质分段讲练，核对关键术语与规范答案，混合题型复测并按需整理笔记"
-  default_prompt: "使用 $semester-study-coach 开始今天的课程学习，读取学期进度和学科画像，依据资料与我指定的课程性质分段讲练，讲全关键术语，用通俗解释配合规范答案，搭配客观题和主观题并穿插旧知识复测，等我要求整理笔记时归档。"
+  short_description: "诊断前置知识，逐级撤去提示，专项练习解题第一步并安排跨日验证"
+  default_prompt: "使用 $semester-study-coach，结合我的学习进度和到期任务，决定今天怎么学。优先处理真正的卡点，保留答疑时间，按独立作答安排复测。"
